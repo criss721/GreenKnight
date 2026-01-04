@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.0" orientation="orthogonal" renderorder="right-down" width="13" height="15" tilewidth="64" tileheight="64" nextobjectid="1">
+ <tileset firstgid="1" name="mapres" tilewidth="64" tileheight="64">
+  <image source="tmx/mapres.png" width="640" height="1152"/>
+ </tileset>
+ <layer name="Tile Layer 1" width="13" height="15">
+  <data encoding="base64" compression="gzip">
+   H4sIAAAAAAAAC5WRsQ6DMAxEU9JMhTIh6ARl7gdUHREj6v9/Ti+SLVmnJKTDUyLHdz45q3NuBA24CDNYwBN4Ux/AC9zlTeu2h4lefcLLEjI6vWu2a0av7z7jxXCOz4kv195glzypnhQb+FZksfkP0BU8eR9Re5P/9NRTyjmIxs5nb9ZbTe2+WeML/jwnnPQ25oyaCbR/8AA/jNZH7QwDAAA=
+  </data>
+ </layer>
+</map>

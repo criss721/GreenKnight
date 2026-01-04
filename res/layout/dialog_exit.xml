@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
+
+    <LinearLayout
+        android:id="@+id/lytDialogExitMain"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="4dip" >
+
+        <TextView
+            android:id="@+id/txtDialogExitCaption"
+            android:layout_width="match_parent"
+            android:layout_height="48dip"
+            android:gravity="center"
+            android:text="کجا میری داداچ ؟"
+            android:textColor="#1F3A93"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="4dip"
+            android:layout_marginTop="4dip" >
+
+            <TextView
+                android:layout_width="0dip"
+                android:layout_height="wrap_content"
+                android:layout_weight="1" />
+
+            <ImageView
+                android:id="@+id/imgDialogExitTelegram"
+                android:layout_width="48dip"
+                android:layout_height="48dip"
+                android:src="@drawable/telegram" />
+
+            <TextView
+                android:layout_width="0dip"
+                android:layout_height="wrap_content"
+                android:layout_weight="1" />
+
+            <ImageView
+                android:id="@+id/imgDialogExitInstagram"
+                android:layout_width="48dip"
+                android:layout_height="48dip"
+                android:src="@drawable/instagram" />
+
+            <TextView
+                android:layout_width="0dip"
+                android:layout_height="wrap_content"
+                android:layout_weight="1" />
+            
+            <ImageView
+                android:id="@+id/imgDialogExitAparat"
+                android:layout_width="48dip"
+                android:layout_height="48dip"
+                android:src="@drawable/aparat" />
+            
+             <TextView
+                android:layout_width="0dip"
+                android:layout_height="wrap_content"
+                android:layout_weight="1" />
+
+            <ImageView
+                android:id="@+id/imgDialogExitShoko"
+                android:layout_width="48dip"
+                android:layout_height="48dip"
+                android:src="@drawable/shoko" />
+
+            <TextView
+                android:layout_width="0dip"
+                android:layout_height="wrap_content"
+                android:layout_weight="1" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="4dip"
+            android:layout_marginTop="4dip"
+            android:gravity="center" >
+
+            <TextView
+                android:id="@+id/txtDialogExitComment"
+                android:layout_width="wrap_content"
+                android:layout_height="48dip"
+                android:gravity="center"
+                android:text="  نظر خود را ارسال کنید  "
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="4dip"
+            android:layout_marginTop="4dip"
+            android:gravity="center" >
+
+            <TextView
+                android:id="@+id/txtDialogExitYes"
+                android:layout_width="wrap_content"
+                android:layout_height="48dip"
+                android:layout_marginLeft="8dip"
+                android:layout_marginRight="8dip"
+                android:gravity="center"
+                android:text="  خارج میرم داداچ  "
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtDialogExitNo"
+                android:layout_width="wrap_content"
+                android:layout_height="48dip"
+                android:layout_marginLeft="8dip"
+                android:layout_marginRight="8dip"
+                android:gravity="center"
+                android:text="  اشتباه زدم داداچ  "
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<level width="1280" height="960" map="tmx/map4.tmx">
+
+    <wall fx="0" fy="0" tx="512" ty="0" type="line"/>
+    <wall fx="512" fy="0" tx="512" ty="128" type="line"/>
+    <wall fx="512" fy="128" tx="640" ty="128" type="line"/>
+    <wall fx="640" fy="128" tx="640" ty="64" type="line"/>
+    <wall fx="640" fy="64" tx="704" ty="64" type="line"/>
+    <wall fx="704" fy="64" tx="704" ty="0" type="line"/>
+    <wall fx="704" fy="0" tx="1216" ty="0" type="line"/>
+    <wall fx="1216" fy="0" tx="1216" ty="320" type="line"/>
+    <wall fx="1216" fy="320" tx="1280" ty="320" type="line"/>
+    <wall fx="1280" fy="320" tx="1280" ty="512" type="line"/>
+    <wall fx="1280" fy="512" tx="1216" ty="512" type="line"/>
+    <wall fx="1216" fy="512" tx="1216" ty="768" type="line"/>
+    <wall fx="1216" fy="768" tx="1280" ty="768" type="line"/>
+    <wall fx="1280" fy="768" tx="1280" ty="960" type="line"/>
+    <wall fx="1280" fy="960" tx="1152" ty="960" type="line"/>
+    <wall fx="1152" fy="960" tx="1152" ty="896" type="line"/>
+    <wall fx="1152" fy="896" tx="640" ty="896" type="line"/>
+    <wall fx="640" fy="896" tx="640" ty="704" type="line"/>
+    <wall fx="640" fy="704" tx="512" ty="704" type="line"/>
+    <wall fx="512" fy="704" tx="512" ty="832" type="line"/>
+    <wall fx="512" fy="832" tx="448" ty="832" type="line"/>
+    <wall fx="448" fy="832" tx="448" ty="896" type="line"/>
+    <wall fx="448" fy="896" tx="128" ty="896" type="line"/>
+    <wall fx="128" fy="896" tx="128" ty="960" type="line"/>
+    <wall fx="128" fy="960" tx="0" ty="960" type="line"/>
+    <wall fx="0" fy="960" tx="0" ty="768" type="line"/>
+    <wall fx="0" fy="768" tx="64" ty="768" type="line"/>
+    <wall fx="64" fy="768" tx="64" ty="576" type="line"/>
+    <wall fx="64" fy="576" tx="128" ty="576" type="line"/>
+    <wall fx="128" fy="576" tx="128" ty="256" type="line"/>
+    <wall fx="128" fy="256" tx="64" ty="256" type="line"/>
+    <wall fx="64" fy="256" tx="64" ty="128" type="line"/>
+    <wall fx="64" fy="128" tx="0" ty="128" type="line"/>
+    <wall fx="0" fy="128" tx="0" ty="0" type="line"/>
+    
+    <wall fx="704" fy="320" tx="832" ty="320" type="line"/>
+    <wall fx="832" fy="320" tx="832" ty="448" type="line"/>
+    <wall fx="832" fy="448" tx="704" ty="448" type="line"/>
+    <wall fx="704" fy="448" tx="704" ty="320" type="line"/>
+   
+    
+    <enemy_xy fx="32" fy="32" tx="0" ty="0" type="enemyxy"/>
+    <enemy_xy fx="928" fy="32" tx="0" ty="0" type="enemyxy"/>
+    <enemy_xy fx="1184" fy="416" tx="0" ty="0" type="enemyxy"/>
+    <enemy_xy fx="1184" fy="864" tx="0" ty="0" type="enemyxy"/>
+    <enemy_xy fx="32" fy="864" tx="0" ty="0" type="enemyxy"/>
+    
+</level>

@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EEEEEE"
+    android:orientation="vertical" >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dip"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:padding="2dp" >
+
+        <ListView
+            android:id="@+id/lstMultiPlayerListView"
+            android:layout_width="175dip"
+            android:layout_height="match_parent"
+            android:divider="@null"
+            android:scrollbarSize="3dip"
+            android:scrollbarThumbVertical="@drawable/scrollbar_vertical_thumb"
+            android:scrollbarTrackVertical="@drawable/scrollbar_vertical_track"
+            tools:listitem="@layout/adapter_newmap" >
+        </ListView>
+
+        <org.andengine.opengl.view.RenderSurfaceView
+            android:id="@+id/rendersurfaceview"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_margin="10dp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical" >
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" >
+
+            <TextView
+                android:id="@+id/TextView10"
+                android:layout_width="0dip"
+                android:layout_height="wrap_content"
+                android:layout_weight="1" />
+
+            <TextView
+                android:id="@+id/txtMultiPlayerDownload"
+                android:layout_width="wrap_content"
+                android:layout_height="48dip"
+                android:gravity="center"
+                android:text="  دانلود مپ جدید  "
+                android:textColor="#FFFFFF"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/textView9"
+                android:layout_width="0dip"
+                android:layout_height="wrap_content"
+                android:layout_weight="1" />
+
+            <TextView
+                android:id="@+id/txtMultiPlayerIp"
+                android:layout_width="192dip"
+                android:layout_height="wrap_content"
+                android:layout_margin="2dip"
+                android:ellipsize="marquee"
+                android:focusable="true"
+                android:gravity="center"
+                android:marqueeRepeatLimit="marquee_forever"
+                android:scrollHorizontally="true"
+                android:singleLine="true"
+                android:text="Your IP : 127.0.0.1"
+                android:textColor="#1e824c"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/textView6"
+                android:layout_width="0dip"
+                android:layout_height="wrap_content"
+                android:layout_weight="1" />
+
+            <TextView
+                android:id="@+id/txtMultiPlayerServer"
+                android:layout_width="96dip"
+                android:layout_height="48dip"
+                android:layout_margin="2dip"
+                android:gravity="center"
+                android:text="میزبان"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/textView8"
+                android:layout_width="0dip"
+                android:layout_height="wrap_content"
+                android:layout_weight="1" />
+
+            <TextView
+                android:id="@+id/txtMultiPlayerClient"
+                android:layout_width="96dip"
+                android:layout_height="48dip"
+                android:layout_margin="2dip"
+                android:gravity="center"
+                android:text="میهمان"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/textView7"
+                android:layout_width="0dip"
+                android:layout_height="wrap_content"
+                android:layout_weight="1" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="2dip"
+            android:gravity="center" >
+
+            <CheckBox
+                android:id="@+id/chkMultiPlayerEasy"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="2dip"
+                android:text="آسانتر شدن مرحله"
+                android:textColor="#1e824c"
+                android:textStyle="bold"
+                android:theme="@style/AppTheme" />
+
+            <SeekBar
+                android:id="@+id/MultiPlayerSeekBar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="4dip"
+                android:layout_weight="1"
+                android:progressDrawable="@drawable/apptheme_scrubber_progress_horizontal_holo_light"
+                android:thumb="@drawable/apptheme_scrubber_control_selector_holo_light" />
+
+            <TextView
+                android:id="@+id/txtMultiPlayerHardPoint"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="2dip"
+                android:layout_marginRight="6dip"
+                android:text="درجه سختی"
+                android:textColor="#1e824c"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

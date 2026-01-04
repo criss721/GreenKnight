@@ -1,0 +1,15 @@
+<resources>
+
+    <string name="app_name">GreenKnight</string>
+    
+    <string name="os">android</string>
+    <string name="script">.php</string>
+    <string name="protocol">http://</string>
+    <string name="worldwideweb">www</string>
+    <string name="iran">ir</string>
+    <string name="nameDigit">abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ_-</string>
+    <string name="heroDialog">بعد از جنگیدن های پیاپی توانایی های شوالیه شما کاسته میشه ؛ و به مرور از قدرت ها کم میشه ، همیشه حواستون باشه که قدرت هارو دوباره ارتقاء بدی </string>
+
+    <color name="btnTopListColor">#FFFFFF</color>
+    
+</resources>

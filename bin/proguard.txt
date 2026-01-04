@@ -1,0 +1,54 @@
+# view AndroidManifest.xml #generated:49
+-keep class com.freestyler.greenknight.criss.ActivitySplash { <init>(...); }
+
+# view AndroidManifest.xml #generated:92
+-keep class com.freestyler.greenknight.criss.ActivityTopList { <init>(...); }
+
+# view AndroidManifest.xml #generated:106
+-keep class com.freestyler.greenknight.criss.ActivityWorld { <init>(...); }
+
+# view AndroidManifest.xml #generated:73
+-keep class com.freestyler.greenknight.criss.BaseActivityGame { <init>(...); }
+
+# view AndroidManifest.xml #generated:61
+-keep class com.freestyler.greenknight.criss.BaseActivityHome { <init>(...); }
+
+# view AndroidManifest.xml #generated:67
+-keep class com.freestyler.greenknight.criss.BaseActivityMenu { <init>(...); }
+
+# view AndroidManifest.xml #generated:99
+-keep class com.freestyler.greenknight.criss.BaseActivitySettings { <init>(...); }
+
+# view AndroidManifest.xml #generated:35
+-keep class com.freestyler.greenknight.criss.G { <init>(...); }
+
+# view AndroidManifest.xml #generated:79
+-keep class com.freestyler.greenknight.multiplayer.MultiPlayerActivity { <init>(...); }
+
+# view AndroidManifest.xml #generated:86
+-keep class com.freestyler.greenknight.multiplayer.MultiPlayerGame { <init>(...); }
+
+# view res/layout/activity_world.xml #generated:7
+-keep class com.google.android.gms.maps.SupportMapFragment { <init>(...); }
+
+# view AndroidManifest.xml #generated:138
+-keep class ir.adward.InterstitialActivity { <init>(...); }
+
+# view AndroidManifest.xml #generated:133
+-keep class ir.adward.VideoActivity { <init>(...); }
+
+# view AndroidManifest.xml #generated:127
+-keep class ir.dgad.VideoActivity { <init>(...); }
+
+# view AndroidManifest.xml #generated:118
+-keep class ir.tapsell.tapsellvideosdk.DirectAdMiddleActivity { <init>(...); }
+
+# view AndroidManifest.xml #generated:113
+-keep class ir.tapsell.tapsellvideosdk.VideoPage { <init>(...); }
+
+# view AndroidManifest.xml #generated:124
+-keep class ir.tapsell.tapsellvideosdk.services.asynchservices.core.HttpService { <init>(...); }
+
+# view res/layout/activity_multiplayer.xml #generated:28
+-keep class org.andengine.opengl.view.RenderSurfaceView { <init>(...); }
+

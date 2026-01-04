@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
+
+    <ScrollView
+        android:id="@+id/scrollView1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbarSize="3dip"
+        android:scrollbarThumbVertical="@drawable/scrollbar_vertical_thumb"
+        android:scrollbarTrackVertical="@drawable/scrollbar_vertical_track" >
+
+        <LinearLayout
+            android:id="@+id/lytDialogBk"
+            android:layout_width="400dip"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical" >
+
+            <ImageView
+                android:id="@+id/imgDialogAvatar"
+                android:layout_width="96dip"
+                android:layout_height="96dip"
+                android:scaleType="fitXY"
+                android:layout_margin="2dip"
+                android:src="@drawable/ic_launcher" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" >
+
+                <EditText
+                    android:id="@+id/edtDialogName"
+                    android:layout_width="0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="2dip"
+                    android:layout_weight="1"
+                    android:ems="10"
+                    android:hint="نام شما"
+                    android:maxLength="12"
+                    android:singleLine="true" />
+
+                <TextView
+                    android:id="@+id/txtDialogNameSubmit"
+                    android:layout_width="96dip"
+                    android:layout_height="48dip"
+                    android:layout_margin="2dip"
+                    android:gravity="center"
+                    android:textStyle="bold"
+                    android:text="ثبت نام"
+                    android:textSize="15sp"
+                    android:textColor="#FFFFFF"  />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" >
+
+                <EditText
+                    android:id="@+id/edtDialogTeam"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="2dip"
+                    android:layout_weight="1"
+                    android:ems="10"
+                    android:hint="یک تیم بسازید یا وارد تیم شوید"
+                    android:maxLength="12"
+                    android:singleLine="true" />
+
+                <TextView
+                    android:id="@+id/txtDialogTeamSubmic"
+                    android:layout_width="96dip"
+                    android:layout_height="48dip"
+                    android:layout_margin="2dip"
+                    android:gravity="center"
+                    android:textSize="15sp"
+                    android:text="ثبت تیم"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="horizontal" >
+
+                <EditText
+                    android:id="@+id/edtDialogDesc"
+                    android:layout_width="0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="2dip"
+                    android:layout_weight="1"
+                    android:ems="10"
+                    android:maxLines="5"
+                    android:hint="شعار شما"
+                    android:maxLength="140" />
+
+                <TextView
+                    android:id="@+id/txtDialogDecSubmit"
+                    android:layout_width="96dip"
+                    android:layout_height="48dip"
+                    android:layout_margin="2dip"
+                    android:gravity="center"
+                    android:text="ثبت شعار"
+                    android:textSize="15sp"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/txtDialogRule"
+                android:layout_marginTop="12dip"
+                android:layout_width="match_parent"
+                android:padding="2dip"
+                android:layout_height="wrap_content"
+                android:textColor="#CF000F"
+                android:text="TextView" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

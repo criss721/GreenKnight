@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<level width="832" height="960" map="tmx/map6.tmx">
+
+    <wall fx="128" fy="0" tx="704" ty="0" type="line"/>
+    <wall fx="128" fy="0" tx="128" ty="64" type="line"/>
+    <wall fx="128" fy="64" tx="64" ty="64" type="line"/>
+    <wall fx="64" fy="64" tx="64" ty="128" type="line"/>
+    <wall fx="64" fy="128" tx="0" ty="128" type="line"/>
+    <wall fx="0" fy="128" tx="0" ty="320" type="line"/>
+    <wall fx="0" fy="320" tx="64" ty="320" type="line"/>
+    <wall fx="64" fy="320" tx="64" ty="896" type="line"/>
+    
+    <wall fx="64" fy="896" tx="768" ty="896" type="line"/>
+    
+    <wall fx="704" fy="0" tx="704" ty="64" type="line"/>
+    <wall fx="704" fy="64" tx="768" ty="64" type="line"/>
+    <wall fx="768" fy="64" tx="768" ty="128" type="line"/>
+    <wall fx="768" fy="128" tx="832" ty="128" type="line"/>
+    <wall fx="832" fy="128" tx="832" ty="320" type="line"/>
+    <wall fx="832" fy="320" tx="768" ty="320" type="line"/>
+    <wall fx="768" fy="320" tx="768" ty="896" type="line"/>
+    
+    <enemy_xy fx="192" fy="32" tx="0" ty="0" type="enemyxy"/>
+    <enemy_xy fx="576" fy="32" tx="0" ty="0" type="enemyxy"/>
+    <enemy_xy fx="16" fy="224" tx="0" ty="0" type="enemyxy"/>
+    <enemy_xy fx="752" fy="224" tx="0" ty="0" type="enemyxy"/>
+    
+</level>

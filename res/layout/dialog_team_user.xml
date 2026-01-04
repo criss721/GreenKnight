@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center" >
+
+        <ImageView
+            android:id="@+id/imgAvatar"
+            android:layout_width="48dip"
+            android:layout_height="48dip"
+            android:layout_margin="2dip"
+            android:src="@drawable/ic_launcher" />
+
+        <TextView
+            android:id="@+id/txtPlayer"
+            android:layout_width="0dip"
+            android:layout_height="wrap_content"
+            android:layout_margin="2dip"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:singleLine="true"
+            android:text="...NAME..."
+            android:textColor="#4183D7"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtKill"
+            android:layout_width="0dip"
+            android:layout_height="wrap_content"
+            android:layout_margin="2dip"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="KILL"
+            android:textColor="#CF000F"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtHurt"
+            android:layout_width="0dip"
+            android:layout_height="wrap_content"
+            android:layout_margin="2dip"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="HURT"
+            android:textColor="#674172"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtMoney"
+            android:layout_width="0dip"
+            android:layout_height="wrap_content"
+            android:layout_margin="2dip"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="MONEY"
+            android:textColor="#F7CA18"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtPlay"
+            android:layout_width="0dip"
+            android:layout_height="wrap_content"
+            android:layout_margin="2dip"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="PLAY"
+            android:textColor="#D35400"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtWin"
+            android:layout_width="0dip"
+            android:layout_height="wrap_content"
+            android:layout_margin="2dip"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="WIN"
+            android:textColor="#1E824C"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtLose"
+            android:layout_width="0dip"
+            android:layout_height="wrap_content"
+            android:layout_margin="2dip"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="LOSE"
+            android:textColor="#446CB3"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+</LinearLayout>

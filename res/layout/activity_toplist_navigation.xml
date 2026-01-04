@@ -1,0 +1,60 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent" >
+
+    <include layout="@layout/activity_toplist" />
+
+    <LinearLayout
+        android:id="@+id/lytTopNavigation"
+        android:layout_width="match_parent"
+        android:layout_height="48dip"
+        android:layout_gravity="bottom|right"
+        android:background="#EEEEEE"
+        android:padding="4dip" >
+
+        <TextView
+            android:id="@+id/txtAttack"
+            android:layout_width="0dip"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="#CF000F"
+            android:gravity="center"
+            android:text="محاجم ها"
+            android:textColor="@color/btnTopListColor"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtMony"
+            android:layout_width="0dip"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="#F7CA18"
+            android:gravity="center"
+            android:text="پولدارها"
+            android:textColor="@color/btnTopListColor"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtPlay"
+            android:layout_width="0dip"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="#1F3A93"
+            android:gravity="center"
+            android:text="تعداد بازی"
+            android:textColor="@color/btnTopListColor"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtClans"
+            android:layout_width="0dip"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="#1E824C"
+            android:gravity="center"
+            android:text="نمایش تیم ها"
+            android:textColor="@color/btnTopListColor"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+</FrameLayout>
